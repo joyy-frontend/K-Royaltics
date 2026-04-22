@@ -1,0 +1,57 @@
+# dependencies
+node_modules/
+
+# build outputs
+dist/
+.vite/
+
+# env / secrets
+.env
+.env.*
+!.env.example
+
+# Kaggle credentials
+kaggle.json
+.kaggle/
+**/kaggle.json
+
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.pytest_cache/
+
+# large/raw data
+data/raw/*.csv
+data/raw/*.zip
+data/raw/*.json
+data/raw/*.parquet
+!data/raw/.gitkeep
+
+# generated processed data
+data/processed/*.csv
+data/processed/*.json
+public/data/processed/*.csv
+public/data/processed/*.json
+!data/processed/.gitkeep
+!public/data/processed/.gitkeep
+
+# generated outputs
+outputs/*.csv
+outputs/*.json
+!outputs/.gitkeep
+
+# logs
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+
+# OS / editor
+.DS_Store
+.idea/
+.vscode/*
+!.vscode/extensions.json
+!.vscode/settings.json
