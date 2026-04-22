@@ -36,6 +36,8 @@ public/data/processed/*.csv
 public/data/processed/*.json
 !data/processed/.gitkeep
 !public/data/processed/.gitkeep
+!public/data/processed/royalty_facts.json
+!public/data/processed/dataset_summary.json
 
 # generated outputs
 outputs/*.csv
@@ -55,3 +57,4 @@ pnpm-debug.log*
 .vscode/*
 !.vscode/extensions.json
 !.vscode/settings.json
+.vercel/

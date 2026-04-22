@@ -1,0 +1,18 @@
+.git/
+node_modules/
+dist/
+
+# raw Kaggle sources are large and regenerated locally
+data/raw/
+data/processed/
+outputs/
+
+# local secrets
+.env
+.env.*
+kaggle.json
+**/kaggle.json
+
+# Python cache
+__pycache__/
+*.py[cod]

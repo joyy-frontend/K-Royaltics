@@ -164,6 +164,44 @@ npm run dev
 
 Open `http://localhost:5173/`.
 
+## Deployment
+
+Live demo: `TODO: add Vercel production URL`
+
+This project is configured for Vercel static deployment.
+
+Vercel settings:
+
+- Build command: `npm run build`
+- Output directory: `dist`
+- SPA rewrite: `/(.*)` -> `/index.html`
+
+Required production data file:
+
+```text
+public/data/processed/royalty_facts.json
+```
+
+Raw Kaggle files in `data/raw` are intentionally excluded from deployment. The processed JSON in `public/data/processed` is included so the app can fetch `/data/processed/royalty_facts.json` in production.
+
+Deploy with Vercel CLI:
+
+```bash
+npm install -g vercel
+vercel login
+vercel --prod
+```
+
+If the processed dataset needs to be refreshed before deployment:
+
+```bash
+npm run download:kaggle -- --dataset asaniczka/top-spotify-songs-in-73-countries-daily-updated
+npm run inspect:data
+npm run prepare:data
+npm run build
+vercel --prod
+```
+
 ## Verify
 
 ```bash

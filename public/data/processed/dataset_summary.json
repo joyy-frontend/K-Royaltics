@@ -1,0 +1,24 @@
+{
+  "main_dataset": "data/raw/universal_top_spotify_songs.csv",
+  "row_count": 7700,
+  "track_count": 210,
+  "date_min": "2025-01-01",
+  "date_max": "2025-06-11",
+  "latest_filter": {
+    "start_date": "2025-01-01",
+    "primary_country": "KR",
+    "kpop_artist_allowlist_size": 28
+  },
+  "metric_sources": {
+    "rank_surrogate": 7700
+  },
+  "rank_surrogate_used": true,
+  "metadata_join_plan": {
+    "join_keys": [
+      "track_id",
+      "track_name",
+      "artist_name"
+    ],
+    "notes": "Additional Kaggle metadata CSVs can be normalized separately and left-joined on track_id when present, otherwise track_name + artist_name."
+  }
+}
